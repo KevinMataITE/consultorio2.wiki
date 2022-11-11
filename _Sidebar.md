@@ -1,1 +1,2 @@
-side bar
+  * [Home](https://github.com/KevinMataITE/consultorio2/wiki)
+
